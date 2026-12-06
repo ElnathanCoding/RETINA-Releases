@@ -1,8 +1,8 @@
-# RETINA — Windows + Android Releases
+# RETINA — Windows, Android + macOS Releases
 
 **RETINA** is an offline AI-assisted diabetic retinopathy research prototype for supported color fundus image analysis.
 
-This public repository is used **only to distribute final Windows and Android application builds**.
+This public repository distributes packaged Windows and Android application builds and macOS research previews.
 
 > The main RETINA source code, research scripts, model-development files, and technical project history remain in a separate private repository.
 
@@ -21,6 +21,16 @@ After the release is published, the direct latest-download links are:
 
 ### Windows
 `https://github.com/ElnathanCoding/RETINA-Releases/releases/latest/download/RETINA_WINDOWS_FINAL.zip`
+
+## macOS — Apple Silicon (preview)
+
+A native ARM64 macOS build completed locally on December 7, 2026. All five original model integrity checks, zero-input model invocations, and a synthetic non-fundus rejection smoke test passed. Local code-signature verification also passed.
+
+**Download status:** the macOS ZIP has not yet been uploaded. Check the [Releases page](https://github.com/ElnathanCoding/RETINA-Releases/releases) for the preview asset when published.
+
+Planned asset: `RETINA_MACOS_ARM64_PREVIEW.zip`. Extract the ZIP and open `RETINA.app` on an Apple Silicon Mac. The build is locally signed; Developer ID signing and notarization have not been established. Intel Mac support, real-fundus prediction parity, offline end-to-end operation, GUI responsiveness, and clinical validation on macOS remain unverified. This preview is for research and educational testing, not clinical diagnosis.
+
+The Windows and Android downloads are unchanged.
 
 ## Final release identities
 
