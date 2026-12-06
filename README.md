@@ -28,7 +28,13 @@ A native ARM64 macOS build completed locally on December 7, 2026. All five origi
 
 **Download status:** the macOS ZIP has not yet been uploaded. Check the [Releases page](https://github.com/ElnathanCoding/RETINA-Releases/releases) for the preview asset when published.
 
-Planned asset: `RETINA_MACOS_ARM64_PREVIEW.zip`. Extract the ZIP and open `RETINA.app` on an Apple Silicon Mac. The build is locally signed; Developer ID signing and notarization have not been established. Intel Mac support, real-fundus prediction parity, offline end-to-end operation, GUI responsiveness, and clinical validation on macOS remain unverified. This preview is for research and educational testing, not clinical diagnosis.
+Prepared and verified asset: `RETINA_MACOS_ARM64_PREVIEW.zip`.
+
+SHA-256: `7d1b45b3e329c0437c96f57faf1c2f1a1ed2fc75e721580de654bc4afbfc3ea8`
+
+The ZIP passed archive-integrity verification, and all five packaged model SHA-256 hashes match the original frozen models. Verify a downloaded copy using `shasum -a 256 RETINA_MACOS_ARM64_PREVIEW.zip`.
+
+Extract the ZIP and open `RETINA.app` on an Apple Silicon Mac. The build is locally signed; Developer ID signing and notarization have not been established. Intel Mac support, real-fundus prediction parity, offline end-to-end operation, GUI responsiveness, and clinical validation on macOS remain unverified. This preview is for research and educational testing, not clinical diagnosis.
 
 The Windows and Android downloads are unchanged.
 
